@@ -1,0 +1,1 @@
+Load sales.csv, tell me the top 3 customers by revenue, and save a bar chart as top3.png.
